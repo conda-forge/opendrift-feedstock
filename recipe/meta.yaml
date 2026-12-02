@@ -1,5 +1,5 @@
 {% set name = "opendrift" %}
-{% set version = "1.14.12" %}
+{% set version = "1.14.13" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opendrift-{{ version }}.tar.gz
-  sha256: 20a44bf4850887eabc35f22d7a606947ddade0868ac7041a1d9508a6ae3d59d1
+  sha256: 5edf9278f9fe082d21f9b09cc2cae5d2d1762e925424bfaf745e263f35f29866
 
 build:
   noarch: python
